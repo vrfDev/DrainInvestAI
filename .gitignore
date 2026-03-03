@@ -1,0 +1,12 @@
+# Bloquear a pasta com a Chave do Gemini e as Senhas!
+.streamlit/
+secrets.toml
+
+# Bloquear o banco de dados (as carteiras do João, Allan, etc)
+*.csv
+
+# Bloquear pastas de ambiente virtual e lixo do Python (padrão)
+venv/
+env/
+__pycache__/
+.DS_Store
